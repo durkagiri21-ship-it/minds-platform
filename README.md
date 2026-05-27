@@ -1,7 +1,7 @@
 <a name="readme-top"></a>
 
 
-
+An open-source AI layer for existing databases.
 <div align="center">
   <a href="https://pypi.org/project/MindsDB/" target="_blank">
     <img src="https://badge.fury.io/py/MindsDB.svg" alt="MindsDB Release" />
